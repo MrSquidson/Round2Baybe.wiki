@@ -9,5 +9,5 @@ Additionally i have the git addon for Pycharm as well as the github desktop appl
 
 # Modules
 The script uses 2 modules
-Wrapper and Colorama (https://pypi.org/project/colorama/)
-Wrapper is used to contain large packets of text within the console without expanding the window too much while Colorama is used to give the text printed by the script a little more punch by allowing it to stand out a little more
+Textwrap and Colorama (https://pypi.org/project/colorama/)
+Textwrap is used to contain large packets of text within the console without expanding the window too much while Colorama is used to give the text printed by the script a little more punch by allowing it to stand out a little more
