@@ -6,3 +6,8 @@ More information on the different aspects of the script might be found on the di
 # Programs
 To work with this project I'm using Pycharm Pro on an educational license to edit the Python code 
 Additionally i have the git addon for Pycharm as well as the github desktop application in order to easily make commits to this repository 
+
+# Modules
+The script uses 2 modules
+Wrapper and Colorama (https://pypi.org/project/colorama/)
+Wrapper is used to contain large packets of text within the console without expanding the window too much while Colorama is used to give the text printed by the script a little more punch by allowing it to stand out a little more
